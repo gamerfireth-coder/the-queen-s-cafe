@@ -1,0 +1,25 @@
+{
+  "overview": "A modern, responsive, and visually premium restaurant website for The Queen's Cafe Restaurant in Dehradun. Features an elegant warm cafe aesthetic with smooth animations, showcasing the menu, gallery, reviews, and contact information.",
+  "features": [
+    "Hero banner with restaurant branding and tagline",
+    "North Indian, Snacks & Beverages menu with prices",
+    "Photo gallery with Google Review images",
+    "Customer reviews showing 4.6/5 star rating",
+    "Services section (Dine-in, Drive-through, Delivery)",
+    "Location map and contact section",
+    "Sticky navigation with smooth scrolling",
+    "Mobile-first responsive design",
+    "SEO optimized for Dehradun restaurant searches"
+  ],
+  "category": "restaurant",
+  "tags": [
+    "restaurant",
+    "cafe",
+    "north-indian",
+    "dehradun",
+    "food",
+    "menu",
+    "landing-page"
+  ],
+  "last_updated": "2026-04-14T15:42:51.996Z"
+}
